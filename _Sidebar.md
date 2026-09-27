@@ -4,3 +4,4 @@
 - [Issues](https://github.com/Modcafe/Fallback/issues)
 - [Source](https://github.com/Modcafe/Fallback)
 - [Wiki](https://github.com/Modcafe/Fallback/wiki)
+- [Team & Contributors](https://github.com/Modcafe/Fallback/wiki/Team)
