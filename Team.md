@@ -1,5 +1,3 @@
-# Contributors
-
 This project is built by a team of contributors from **Modcafe**, **Rebase**, and independent contributors.
 
 ## Maintainers
